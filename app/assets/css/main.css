@@ -1,0 +1,57 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+@theme default {
+  --color-primary: #1d4ed8;
+  --color-gray-100: #f7fafc;
+  --color-gray-200: #eff2f4;
+  --color-gray-300: #dee2e7;
+  --color-gray-400: #bdc4cd;
+  --color-gray-500: #8b96a5;
+  --color-gray-600: #505050;
+  --color-dark: #1c1c1c;
+  --color-red: #fa3434;
+  --color-orange: #ff9017;
+  --color-yellow: #ffe5bf;
+  --color-green-100: #c3ffcb;
+  --color-green: #00b518;
+  --color-base: #e3efff;
+}
+
+:root {
+  --ui-primary: var(--color-primary);
+  --ui-success: var(--color-green);
+  --ui-error: var(--color-red);
+  --ui-warning: var(--color-orange);
+}
+
+@layer base {
+  body {
+    @apply text-dark bg-gray-100;
+  }
+  h1 {
+    font-size: 3rem;
+  }
+  h2 {
+    font-size: 2rem;
+  }
+  h3 {
+    font-size: 1.5rem;
+  }
+  h4 {
+    font-size: 1.25rem;
+  }
+  h5 {
+    font-size: 1.125rem;
+  }
+  h6,
+  p {
+    font-size: 1rem;
+  }
+  span {
+    font-size: 0.875rem;
+  }
+  small {
+    font-size: 0.75rem;
+  }
+}
